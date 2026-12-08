@@ -15,4 +15,7 @@ class Buku extends Model
         'tgl_terbit',
         'cover'
     ];
+    protected $casts = [
+        'tgl_terbit' => 'date'
+    ];
 }

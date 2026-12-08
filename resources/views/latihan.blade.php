@@ -10,5 +10,7 @@
     <h1>Latihan 1</h1>
     <h2>Nama: {{ $nama }}</h2>
     <h2>Kelas: {{ $kelas }}</h2>
+
+    
 </body>
 </html>

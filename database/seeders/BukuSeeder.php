@@ -13,7 +13,7 @@ class BukuSeeder extends Seeder
      */
     public function run(): void
     {
-        for ($i = 0; $i < 13; $i++ ) {
+        for ($i = 0; $i < 12; $i++ ) {
             Buku::create([
                 'judul'         => fake()->sentence(3),
                 'penulis'       => fake()->name(),
